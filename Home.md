@@ -34,7 +34,7 @@ java -Xbootclasspath/a:$JAVA_HOME/lib/tools.jar -jar bootstrap.jar
 
 
 
-![图](https://xujie-ymm.oss-cn-hangzhou.aliyuncs.com/images/image-20200818201959949-20200824153049705.png)
+![图](https://github.com/ymm-tech/easy-byte-coder/blob/master/img/image-20200818201959949.png)
 
 
 
