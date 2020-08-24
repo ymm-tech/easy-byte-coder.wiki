@@ -73,13 +73,13 @@ agent模式启动:
 
 ## plugins编写规范
 
-[plugins编写规范](./plugins编写规范.md)
+[plugins编写规范](https://github.com/ymm-tech/easy-byte-coder/wiki/plugins编写规范)
 
 ## plugins注解说明
 
-[注解说明](./注解说明.md)
+[注解说明](./注解说明)
 
 ## 动态注入案例
 
-- [动态注入案例：实时修复一个空指针异常](./动态注入案例：实时修复一个空指针异常.md)
+- [动态注入案例：实时修复一个空指针异常](./动态注入案例：实时修复一个空指针异常)
 
