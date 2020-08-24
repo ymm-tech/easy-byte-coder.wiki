@@ -81,6 +81,6 @@ agent模式启动:
 
 ## 注入案例
 
-- [动态注入案例：实时修复一个空指针异常](./动态注入案例：实时修复一个空指针异常)
-- [agent注入案例: 注入一个spring Bean并且利用spring自身的环绕注解@Around 实现Service出入参拦截](./agent注入案例: 注入一个spring Bean并且实现Service出入参拦截)
+- [动态注入案例:实时修复一个空指针异常](./动态注入案例：实时修复一个空指针异常)
+- [agent注入案例:注入一个spring Bean并且利用spring自身的环绕注解@Around 实现Service出入参拦截](./agent注入案例:注入一个spring Bean并且实现Service出入参拦截)
 
