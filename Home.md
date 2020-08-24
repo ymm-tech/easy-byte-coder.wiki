@@ -52,7 +52,7 @@ Attached to target JVM and loaded Java agent successfully
 agent模式启动:
 
 ```
--javaagent:/Users/xujie/work/ymm/jar/agent.jar=plugins=systemtime.jar:RunMode=mock
+-javaagent:/Users/xujie/work/ymm/jar/agent.jar=plugins=systemtime.jar
 ```
 
 
